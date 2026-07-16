@@ -1,0 +1,7 @@
+Durante este curso aprendí que la tecnología puede ayudar a fortalecer la participación ciudadana y la organización comunitaria.
+ También comprendí la importancia de utilizar bases de datos para almacenar información de manera organizada. 
+ Aprendí cómo un backend permite que una aplicación funcione correctamente y cómo se pueden generar documentos automáticamente.
+  Además, conocí herramientas de automatización como n8n y Telegram para enviar notificaciones de forma eficiente.
+   Entendí que es importante proteger los datos personales de los usuarios y recopilar únicamente la información necesaria.
+    Este curso me permitió conocer el proceso de desarrollo de una solución tecnológica desde la planificación hasta la implementación.
+     Considero que estos conocimientos pueden aplicarse en proyectos reales para beneficiar a las comunidades y mejorar la comunicación entre las personas.

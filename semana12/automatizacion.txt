@@ -1,0 +1,10 @@
+Automatización con n8n o Telegram
+
+Evento:
+Cuando se registra una nueva causa en la plataforma.
+
+Mensaje:
+"Nueva causa creada en la plataforma. Revísala y conoce cómo puedes apoyar."
+
+Información que no debe enviarse:
+No se deben enviar cédulas, números de teléfono, direcciones, correos electrónicos, comentarios privados ni otros datos personales o sensibles de los usuarios.
